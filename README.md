@@ -1,0 +1,1 @@
+# QR-Based-management-system-with-session-management-
